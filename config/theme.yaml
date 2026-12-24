@@ -1,0 +1,13 @@
+# Default theme for the fictional Brightquill Agency.
+agency_name: "Brightquill Agency (fictional)"
+tagline: "Monthly Performance Report"
+logo_initials: "BQ"
+primary: "#1f3a5f"
+accent: "#f47230"
+text: "#191919"
+muted: "#666666"
+positive: "#008a17"
+negative: "#c62828"
+series: ["#257de0", "#f47230", "#00b894", "#f2a600"]
+comparison: "#b8bec6"
+page_size: "A4"

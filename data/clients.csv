@@ -1,0 +1,25 @@
+client_id,client_name,industry,account_manager,currency,note
+C001,Copperleaf Ceramics,Retail,A. Rivera,USD,fictional
+C002,Juniper Vale Outfitters,Retail,J. Okafor,USD,fictional
+C003,Saltmarsh Cycle Works,Retail,M. Lindqvist,USD,fictional
+C004,Quillbrook Dental Studio,Healthcare,S. Tanaka,USD,fictional
+C005,Ember & Oat Bakehouse,Food & Beverage,A. Rivera,USD,fictional
+C006,Lanternfield Language School,Education,J. Okafor,USD,fictional
+C007,Mossgate Home Repair,Home Services,M. Lindqvist,USD,fictional
+C008,Briarwick Pet Supply,Retail,S. Tanaka,USD,fictional
+C009,Tidewell Yoga Loft,Fitness,A. Rivera,USD,fictional
+C010,Orchardine Florists,Retail,J. Okafor,USD,fictional
+C011,Pebblecrest Accounting,Professional Services,M. Lindqvist,USD,fictional
+C012,Starling Row Bookshop,Retail,S. Tanaka,USD,fictional
+C013,Ironfern Climbing Gym,Fitness,A. Rivera,USD,fictional
+C014,Hollowmere Coffee Roasters,Food & Beverage,J. Okafor,USD,fictional
+C015,Kestrel Lane Law Office,Professional Services,M. Lindqvist,USD,fictional
+C016,Windlow Solar Installers,Home Services,S. Tanaka,USD,fictional
+C017,Ambergrove Skin Clinic,Healthcare,A. Rivera,USD,fictional
+C018,Thistledown Toy Co,Retail,J. Okafor,USD,fictional
+C019,Cobaltreef Dive Center,Travel,M. Lindqvist,USD,fictional
+C020,Rookwood Coding Bootcamp,Education,S. Tanaka,USD,fictional
+C021,Fernhollow Guest House,Travel,A. Rivera,USD,fictional
+C022,Velvetpine Furniture,Retail,J. Okafor,USD,fictional
+C023,Brindlebay Vet Clinic,Healthcare,M. Lindqvist,USD,fictional
+C024,Silverbirch Tutoring,Education,S. Tanaka,USD,fictional

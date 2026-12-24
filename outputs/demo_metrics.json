@@ -1,0 +1,44 @@
+{
+  "clients": 24,
+  "metric_rows": 1152,
+  "months_of_history": 12,
+  "reporting_month": "2026-11",
+  "load_seconds": 0.125,
+  "reports_ok": 24,
+  "reports_failed": 0,
+  "all_reports_4_pages": true,
+  "batch_total_seconds": 12.312,
+  "mean_seconds_per_report": 0.513,
+  "median_seconds_per_report": 0.495,
+  "max_seconds_per_report": 0.663,
+  "mean_pdf_kb": 110.4,
+  "insight_rule_counts": {
+    "top_channel": 20,
+    "channel_swing": 18,
+    "roas_strong": 14,
+    "revenue_up": 13,
+    "revenue_down": 9,
+    "period_high": 8,
+    "cpa_down": 7,
+    "traffic_up_conv_down": 4,
+    "conv_down": 4,
+    "cpa_up": 4,
+    "period_low": 4,
+    "conv_up": 3,
+    "traffic_down_conv_up": 3,
+    "revenue_flat": 2
+  },
+  "sample_pdfs": [
+    "2026-11_C001_copperleaf-ceramics.pdf",
+    "2026-11_C005_ember-oat-bakehouse.pdf",
+    "2026-11_C014_hollowmere-coffee-roasters.pdf",
+    "alt-theme_2026-11_C008_briarwick-pet-supply.pdf"
+  ],
+  "previews": [
+    "2026-11_C001_copperleaf-ceramics_page1.png",
+    "2026-11_C001_copperleaf-ceramics_page2.png",
+    "2026-11_C001_copperleaf-ceramics_page3.png",
+    "2026-11_C001_copperleaf-ceramics_page4.png",
+    "alt-theme_2026-11_C008_briarwick-pet-supply_page1.png"
+  ]
+}
